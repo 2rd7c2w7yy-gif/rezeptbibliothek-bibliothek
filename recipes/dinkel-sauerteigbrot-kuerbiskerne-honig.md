@@ -1,6 +1,6 @@
 ---
 id: "b3b42954-3083-449f-9204-166f4be25a8e"
-title: "Dinkel-Sauerteigbrot mit Kürbiskernen & Honig (TM6)"
+title: "Dinkel-Sauerteigbrot mit Kürbiskernen & Honig"
 category: "Backen"
 device: "Thermomix (TM6/TM7)"
 group: ""

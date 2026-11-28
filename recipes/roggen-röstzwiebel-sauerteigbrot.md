@@ -1,6 +1,6 @@
 ---
 id: "d4c94e23-5322-416c-9cee-4be7a8639de5"
-title: "Röstzwiebel-Sauerteigbrot mit Kümmel (TM6)"
+title: "Röstzwiebel-Sauerteigbrot mit Kümmel"
 category: "Backen"
 device: "Thermomix (TM6/TM7)"
 group: ""

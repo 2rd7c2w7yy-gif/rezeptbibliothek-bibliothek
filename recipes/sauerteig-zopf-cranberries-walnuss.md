@@ -1,6 +1,6 @@
 ---
 id: "5892b223-4073-4552-82c8-91035503f7cd"
-title: "Sauerteig-Zopf mit Cranberries & Walnüssen (TM6)"
+title: "Sauerteig-Zopf mit Cranberries & Walnüssen"
 category: "Backen"
 device: "Thermomix (TM6/TM7)"
 group: ""
