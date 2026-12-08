@@ -4,8 +4,9 @@ title: "Das einfachste Brot der Welt – ohne Kneten"
 category: "Backen"
 device: "Thermomix (TM6/TM7)"
 group: ""
+image: "images/recipe-dbda0348-cae9-44c7-b621-3b5290db876e.jpg"
 created: "2026-12-01T21:45:30.000Z"
-updated: "2026-12-01T21:45:30.000Z"
+updated: "2026-12-08T20:20:05.000Z"
 ---
 
 

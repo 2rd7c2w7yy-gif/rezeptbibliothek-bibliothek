@@ -4,8 +4,9 @@ title: "Sauerteig-Zopf mit Cranberries & Walnüssen"
 category: "Backen"
 device: "Thermomix (TM6/TM7)"
 group: ""
+image: "images/recipe-5892b223-4073-4552-82c8-91035503f7cd.jpg"
 created: "2026-11-28T08:34:24.181Z"
-updated: "2026-11-28T20:09:43.000Z"
+updated: "2026-12-08T20:20:05.000Z"
 ---
 
 ## Freies Kochen

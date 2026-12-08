@@ -4,8 +4,9 @@ title: "Vegetarische Thai-Reispfanne mit Tofu & Naturreis"
 category: "Hauptgerichte"
 device: "Thermomix (TM6/TM7)"
 group: ""
+image: "images/recipe-e77eb79c-40ee-4836-976f-223e9880138a.jpg"
 created: "2026-11-28T15:14:44.125Z"
-updated: "2026-11-28T15:14:44.125Z"
+updated: "2026-12-08T20:25:18.000Z"
 ---
 
 ## Freies Kochen

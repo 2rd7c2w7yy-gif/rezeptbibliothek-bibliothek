@@ -4,8 +4,9 @@ title: "Dinkel-Sauerteigbrot mit Kürbiskernen & Honig"
 category: "Backen"
 device: "Thermomix (TM6/TM7)"
 group: ""
+image: "images/recipe-b3b42954-3083-449f-9204-166f4be25a8e.jpg"
 created: "2026-11-28T08:34:24.181Z"
-updated: "2026-11-28T20:09:43.000Z"
+updated: "2026-12-08T20:20:05.000Z"
 ---
 
 ## Freies Kochen

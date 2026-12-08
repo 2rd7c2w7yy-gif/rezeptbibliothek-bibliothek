@@ -4,8 +4,9 @@ title: "Zwiebelsuppe mit Baguette & Greyerzer"
 category: "Suppen"
 device: "Thermomix (TM6/TM7)"
 group: ""
+image: "images/recipe-53ebebb3-df5d-4800-ba43-64043ccfaf0a.jpg"
 created: "2026-12-01T21:58:43.000Z"
-updated: "2026-12-01T21:58:43.000Z"
+updated: "2026-12-08T20:25:18.000Z"
 ---
 
 

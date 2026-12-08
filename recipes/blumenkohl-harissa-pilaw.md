@@ -4,8 +4,9 @@ title: "Blumenkohl-Harissa-Pilaw"
 category: "Hauptgerichte"
 device: "Thermomix (TM6/TM7)"
 group: ""
+image: "images/recipe-75e09ddf-ba3b-44d9-b098-63913d553345.jpg"
 created: "2026-12-01T21:43:55.000Z"
-updated: "2026-12-01T21:43:55.000Z"
+updated: "2026-12-08T20:20:05.000Z"
 ---
 
 
