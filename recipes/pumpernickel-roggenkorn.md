@@ -5,7 +5,7 @@ category: "Backen"
 device: "Thermomix (TM6/TM7)"
 image: "images/recipe-d5277f58-e654-42b9-9a46-5df69f20cea1.jpg"
 created: "2026-12-22T21:42:05.000Z"
-updated: "2026-12-22T21:42:57.000Z"
+updated: "2026-12-23T08:05:20.000Z"
 ---
 
 
@@ -16,8 +16,6 @@ updated: "2026-12-22T21:42:57.000Z"
 # Pumpernickel aus Roggenkörnern (Gusseisen)
 
 **Portionen:** 1 kleiner Laib, ca. 10–12 Scheiben | **Arbeitszeit:** ca. 30 Min. | **Gesamtzeit:** ca. 16 Std. bis zum Auskühlen, plus 8–12 Std. Reifen | **Schwierigkeit:** Mittel
-
-**Kritisch korrigiert:** 500 g Körner ergeben ungefähr 500 g Vollkornschrot. Kürzeres Mahlen verhindert feines Mehl; die längere Quellzeit unterstützt frisch gemahlenen Schrot. Über-Nacht-Backen ersetzt nicht das anschließende Auskühlen und Reifen.
 
 ### Zutaten
 
@@ -53,8 +51,6 @@ updated: "2026-12-22T21:42:57.000Z"
 # Pumpernickel aus Roggenkörnern (Gusseisen)
 
 **Portionen:** 1 kleiner Laib, ca. 10–12 Scheiben | **Arbeitszeit:** ca. 30 Min. | **Gesamtzeit:** ca. 16 Std. bis zum Auskühlen, plus 8–12 Std. Reifen | **Schwierigkeit:** Mittel
-
-**Kritisch korrigiert:** 500 g Körner ergeben ungefähr 500 g Vollkornschrot. Kürzeres Mahlen verhindert feines Mehl; die längere Quellzeit unterstützt frisch gemahlenen Schrot. Über-Nacht-Backen ersetzt nicht das anschließende Auskühlen und Reifen.
 
 ### Zutaten
 
