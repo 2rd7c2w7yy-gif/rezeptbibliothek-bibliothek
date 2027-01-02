@@ -5,7 +5,7 @@ category: "Saucen & Dips"
 device: "Thermomix (TM6/TM7)"
 image: "images/recipe-ac6df0c1-958d-47a1-8fdf-6864a83102c4.jpg"
 created: "2027-01-02T11:53:32.000Z"
-updated: "2027-01-02T11:53:32.000Z"
+updated: "2027-01-02T12:44:13.211Z"
 ---
 
 ## Freies Kochen
